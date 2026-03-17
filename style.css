@@ -1,0 +1,500 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Montserrat", sans-serif;
+}
+
+/* global */
+.hidden {
+    display: none;
+}
+
+.show {
+    display: block;
+}
+
+.layout-container {
+    max-width: 1440px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+/*  MAIN SECTION  */
+main {
+    min-height: 100vh;
+    display: flex;
+    justify-content: space-between;
+}
+
+.brand-header img {
+    width: 357px;
+    height: auto;
+    display: block;
+}
+
+/* LEFT SIDE */
+#homeSection .panel-left {
+    padding-top: 50px;
+    display: flex;
+    flex-direction: column;
+}
+
+#homeSection .panel-left-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.panel-left h1 {
+    font-weight: 750;
+    font-style: 95 Black;
+    font-size: 48px;
+    line-height: 100%;
+    margin-bottom: 12px;
+}
+
+.panel-left p {
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 100%;
+    margin-bottom: 60px;
+}
+
+.action-group {
+    max-width: 495px;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+#homeSection .action-group button {
+    width: 230px;
+    height: 50px;
+    border-radius: 25px;
+    border: 1px solid #fa4b00;
+    background: transparent;
+    color: #fa4b00;
+    font-weight: 750;
+    font-size: 16px;
+    line-height: 100%;
+    cursor: pointer;
+}
+
+#homeSection .action-group button:hover {
+    background: #fa4b00;
+    color: #fff;
+}
+
+/* RIGHT SIDE */
+#homeSection .panel-right {
+    padding-inline: 35px;
+    padding-top: 246px;
+    padding-bottom: calc(246px - 60px);
+    background: #f1eee8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#homeSection .panel-right img {
+    width: 531px;
+    height: auto;
+    display: block;
+}
+
+/* skill view */
+/* LEFT */
+#skillSection .panel-left {
+    padding-left: 135px;
+    padding-top: 50px;
+    display: flex;
+    flex-direction: column;
+    width: 541px;
+    background: #f8f8f8;
+}
+
+#skillSection .panel-left-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.tech-logo img {
+    width: 220px;
+    height: auto;
+    display: block;
+}
+
+.logo-shadow img {
+    width: 270px;
+    height: auto;
+    display: block;
+}
+
+#skillSection .panel-right-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+#skillSection .panel-left {
+    width: 541px;
+}
+
+#skillSection .panel-right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 135px;
+}
+
+#skillSection .panel-right-content h2 {
+    font-weight: 750;
+    font-size: 48px;
+    line-height: 100%;
+    color: #000000;
+    margin-bottom: 20px;
+}
+
+#skillSection .panel-right-content span {
+    font-weight: 600;
+    font-size: 20px;
+    color: #9fa7ac;
+    margin-bottom: 80px;
+    line-height: 100%;
+}
+
+#skillSection .panel-right-content p {
+    font-weight: 600;
+    font-size: 20px;
+    color: #000000;
+    line-height: 100%;
+    margin-bottom: 49px;
+}
+
+#skillSection .panel-right-content .action-group #answerYes {
+    background: #000000;
+    color: #ffffff;
+    width: 180px;
+    height: 50px;
+    border-radius: 25px;
+    font-weight: 750;
+    font-size: 20px;
+    line-height: 100%;
+    cursor: pointer;
+}
+
+#skillSection .panel-right-content .action-group #answerNo {
+    background: #ffffff;
+    color: #000000;
+    width: 180px;
+    height: 50px;
+    border-radius: 25px;
+    font-weight: 750;
+    font-size: 20px;
+    line-height: 100%;
+    border: 1px solid #000000;
+    cursor: pointer;
+}
+
+.progress-title {
+    font-weight: 750;
+    font-size: 16px;
+    line-height: 100%;
+    color: #494949;
+    margin-bottom: 15px;
+    margin-top: 130px;
+}
+
+.progress-bar {
+    height: 8px;
+    width: 576px;
+    background: #efefef;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+.progress-indicator {
+    height: 100%;
+    width: 0%;
+    background: #494949;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+/* end page */
+/* LEFT SIDE */
+.result-left-panel {
+    padding-top: 50px;
+    display: flex;
+    flex-direction: column;
+}
+
+.result-left-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 80%;
+}
+
+.result-left-content h1 {
+    font-weight: 750;
+    font-size: 48px;
+    line-height: 100%;
+    color: #000000;
+    margin-bottom: 12px;
+}
+
+.result-left-content p {
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 100%;
+    color: #000000;
+    margin-bottom: 50px;
+}
+
+#resultSkillLists {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+#resultSkillLists {
+    display: flex;
+    row-gap: 25px;
+    column-gap: 30px;
+    flex-wrap: wrap;
+    margin-bottom: 121px;
+}
+
+.skill-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#resultSkillLists span {
+    font-weight: 750;
+    font-size: 16px;
+    line-height: 100%;
+    color: #000000;
+    white-space: nowrap;
+}
+
+#resultSkillLists img {
+    width: 9.3px;
+    height: 7px;
+}
+
+.result-right-panel {
+    padding-inline: 35px;
+    padding-top: 246px;
+    padding-bottom: 275px;
+    background: #f8f8f8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.result-right-panel img {
+    width: 444px;
+    height: auto;
+    display: block;
+}
+
+#return-home {
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 100%;
+    color: #fa4b00;
+    text-decoration: none;
+}
+
+#return-home img {
+    height: 10px;
+    width: 10px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #f2662e;
+    color: #ffffff;
+    padding-block: 20px;
+    font-family: Karla;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+}
+
+.footer-wrapper {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+/* for 1440px */
+@media (max-width: 1440px) {
+    .layout-container {
+        max-width: 1305px;
+        margin: 0 0 0 auto;
+        width: 100%;
+    }
+
+    #skillSection {
+        max-width: 1305px;
+        margin: 0 0 0 0;
+        width: 100%;
+    }
+
+    .footer-wrapper {
+        padding-left: 135px;
+    }
+}
+
+/* mobile */
+@media (max-width: 768px) {
+    main {
+        flex-direction: column;
+    }
+
+    #homeSection .panel-left,
+    #skillSection .panel-left,
+    .result-left-panel {
+        padding: 20px;
+        width: 100%;
+    }
+
+    #homeSection .panel-right {
+        padding-block: 80px;
+    }
+
+    #homeSection .panel-right img {
+        width: 400px;
+        height: auto;
+    }
+
+    #skillSection .panel-right {
+        padding: 20px;
+    }
+
+    .result-right-panel {
+        padding-block: 80px;
+    }
+
+    .result-right-panel img {
+        width: 400px;
+        height: auto;
+    }
+
+    .panel-left-content,
+    .panel-right-content,
+    .result-left-content {
+        text-align: center;
+        align-items: center;
+    }
+
+    .panel-left h1,
+    #skillSection .panel-right-content h2,
+    .result-left-content h1 {
+        font-size: 32px;
+    }
+
+    .panel-left p,
+    #skillSection .panel-right-content p,
+    #skillSection .panel-right-content span,
+    .result-left-content p {
+        font-size: 16px;
+        line-height: 1.4rem;
+    }
+
+    .action-group {
+        justify-content: center;
+        max-width: 100%;
+    }
+
+    .action-group button {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    /* Logo */
+    .brand-header img {
+        width: 220px;
+        height: auto;
+        margin: 0 auto;
+        margin-bottom: 20px;
+    }
+
+    /* Progress bar */
+    .progress-title {
+        text-align: center;
+    }
+
+    .progress-bar {
+        width: 100%;
+    }
+
+    /* End page skills */
+    .result-left-content {
+        margin: 0 auto;
+    }
+
+    #resultSkillLists {
+        justify-content: center;
+    }
+
+    #skillSection .panel-left-content {
+        min-height: 400px;
+    }
+
+    .tech-logo {
+        height: 100%;
+        margin-bottom: 12px;
+    }
+
+    #skillSection .tech-logo img {
+        width: 180px;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    /* Footer */
+    footer {
+        padding: 15px;
+        text-align: center;
+    }
+}
+
+#homeSection,
+#skillSection,
+#resultSection {
+    display: none;
+}
+
+div[data-main="home-view"] #homeSection {
+    display: block;
+}
+
+div[data-main="frontend"] #skillSection {
+    display: block;
+}
+
+div[data-main="backend"] #skillSection {
+    display: block;
+}
+
+div[data-main="fullstack"] #skillSection {
+    display: block;
+}
+
+div[data-main="endpage"] #resultSection {
+    display: block;
+}

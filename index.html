@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Echologyx</title>
+    <!-- link css -->
+    <link rel="stylesheet" href="style.css" />
+    <!-- google font -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+    <div data-main="home-view" class="app-root">
+        <!-- home page CONTENT -->
+        <div class="layout-container" id="homeSection">
+            <main>
+                <div class="panel-left">
+                    <!-- header -->
+                    <header class="brand-header">
+                        <img src="/Images/Echologyx Logo.png" alt="Echologyx" />
+                    </header>
+                    <div class="panel-left-content">
+                        <h1>Hello and welcome.</h1>
+                        <p>Before we begin, please select a type of development.</p>
+
+                        <div class="action-group">
+                            <button data-skill="frontend">Front-end development</button>
+                            <button data-skill="backend">Back-end development</button>
+                            <button data-skill="fullstack">Full stack development</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel-right">
+                    <img src="/Images/Coding-cuate 1.png" alt="Developer " />
+                </div>
+            </main>
+        </div>
+
+        <!-- SKILL VIEW -->
+        <div class="layout-container" id="skillSection">
+            <main>
+                <div class="panel-left">
+                    <!-- SAME header -->
+                    <header class="brand-header">
+                        <img src="/Images/Echologyx Logo.png" alt="Echologyx" />
+                    </header>
+
+                    <div class="panel-left-content">
+                        <!-- Skill Logo -->
+                        <div class="tech-logo">
+                            <img id="tech-logo" src="" alt="" />
+                        </div>
+
+                        <div class="logo-shadow">
+                            <img src="/images/Shadow.png" alt="" />
+                        </div>
+                    </div>
+                </div>
+
+                <div class="panel-right">
+                    <!-- Progress -->
+                    <div class="progress-area">
+                        <p id="progressText" class="progress-title"></p>
+
+                        <div class="progress-bar">
+                            <div class="progress-indicator"></div>
+                        </div>
+                    </div>
+
+                    <div class="panel-right-content">
+                        <h2 id="techTitle"></h2>
+                        <span id="techDescription"> </span>
+                        <p id="techQuestion"></p>
+
+                        <div class="action-group">
+                            <button id="answerYes">Yes</button>
+                            <button id="answerNo">No</button>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+
+        <!-- end page -->
+        <div class="layout-container" id="resultSection">
+            <main>
+                <div class="result-left-panel">
+                    <!-- header -->
+                    <header class="brand-header">
+                        <img src="/Images/Echologyx Logo.png" alt="Echologyx" />
+                    </header>
+
+                    <div class="result-left-content">
+                        <h1>Thank you!</h1>
+                        <p>
+                            Here are the summary of <span id="resultSkillTitle"></span>
+                        </p>
+
+                        <div id="resultSkillLists"></div>
+
+                        <a id="return-home" href="#"><img src="/Images/Arrow.png" alt="" />
+                            <span>Back to home</span></a>
+                    </div>
+                </div>
+
+                <div class="result-right-panel">
+                    <img src="/Images/Programming-pana 1.png" alt="" />
+                </div>
+            </main>
+        </div>
+
+        <!-- footer -->
+
+        <footer class="site-footer">
+            <div class="footer-wrapper">
+                <p>Copyright © 2022 ECHOLOGYX. All rights reserved</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
